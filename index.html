@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">amazon</div>
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search Amazon">
+            <button id="searchBtn">🔍</button>
+        </div>
+
+        <div class="cart">
+            🛒 Cart <span id="cartCount">0</span>
+        </div>
+    </nav>
+
+    <section class="slider">
+        <button class="nav-btn prev">&#10094;</button>
+
+        <div class="slides">
+            <img src="https://cdn.beebom.com/content/2025/09/amazon-great-indian-festival-sale-smartphone-discounts-banner.jpg" class="slide active">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.e5TRymkjSy9e3uAM7_aWvQHaEK?pid=Api&P=0&h=180" class="slide">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.gadLRw2RYF4GdXH7oiKOEgHaC5?pid=Api&P=0&h=180" class="slide">
+        </div>
+
+        <button class="nav-btn next">&#10095;</button>
+    </section>
+
+    <main>
+        <h2>Today's Deals</h2>
+        <div class="products" id="productContainer"></div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
